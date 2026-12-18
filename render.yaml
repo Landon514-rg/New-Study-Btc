@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: btc-scalp-study
+    runtime: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit

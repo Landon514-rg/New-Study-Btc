@@ -1,0 +1,9 @@
+{
+  "name": "btc-scalp-study",
+  "version": "1.0.0",
+  "description": "BTC paper-trading scalp study bot (never places real orders)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22" },
+  "private": true
+}
